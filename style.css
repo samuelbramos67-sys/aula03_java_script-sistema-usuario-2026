@@ -1,0 +1,60 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.usuario {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.usuario input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+.usuario button {
+    padding: 12px;
+    background-color: #00ff95;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.usuario button:hover {
+    background-color: #04a133;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    text-align: center;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.galeria .nome {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.galeria .cargo {
+    font-size: 14px;
+    color: gray;
+}
